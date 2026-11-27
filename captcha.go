@@ -7,8 +7,8 @@ import (
 )
 
 type Config struct {
-	PublicKey string `cfg:"public_key"`
-	PrivatKey string `cfg:"privat_key"`
+	PublicKey string `yaml:"public_key"`
+	PrivatKey string `yaml:"privat_key"`
 }
 
 type GoogleRecaptchaResponse struct {
